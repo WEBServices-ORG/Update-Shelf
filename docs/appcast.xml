@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.3</title>
+  <description>Saving a GitHub token enables GitHub CLI checks. This update also corrects empty uv results and skips app links whose targets are missing.</description>
+  <pubDate>Tue, 01 Dec 2026 04:19:22 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.3-build160</link>
+  <sparkle:version>160</sparkle:version>
+  <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.3-build160/Update-Shelf-0.9.3-Apple-Silicon.zip" length="3242454" type="application/octet-stream" sparkle:edSignature="z7pcoBmH8Zjqx0+HVvWzU2zAyL+kvUnWliANL62h/tMQMG27DtGOxmdojM4RQsrsZMPAUF0vyQddG3attwDPBw==" />
+</item>
+<item>
   <title>Update Shelf 0.9.21</title>
   <description>Set a personal access token for mapped GitHub CLI checks under Settings → GitHub repositories. The token is saved in macOS Keychain.</description>
   <pubDate>Tue, 01 Dec 2026 04:03:30 GMT</pubDate>
