@@ -20,9 +20,9 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 ## App preview
 
-![Update Shelf 0.9.17 scan controls](docs/assets/update-shelf-0.9.17-screenshot-720p.png)
+![Update Shelf 0.9.4 example library showing source filters, update candidates, and HandBrake details](docs/assets/update-shelf-0.9.4-screenshot-fhd.jpg)
 
-Library preview from version 0.9.17.
+Update Shelf 0.9.4 build 161 with example data, captured at 1920 × 1080.
 
 ## What the app does
 
