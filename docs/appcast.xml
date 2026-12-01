@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.4</title>
+  <description>Restores the native bridge for the current reviewed Homebrew revision and keeps support for the previous reviewed revision.</description>
+  <pubDate>Tue, 01 Dec 2026 04:42:05 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.4-build161</link>
+  <sparkle:version>161</sparkle:version>
+  <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.4-build161/Update-Shelf-0.9.4-Apple-Silicon.zip" length="3243128" type="application/octet-stream" sparkle:edSignature="jEhn59YaG9oPwHeE/UFFWZhckosm8EJgnf8ppyyMr9TKJm3QVrw5SdZpRa5if70e4/qbqBRn3DF5McLJOfdOCw==" />
+</item>
+<item>
   <title>Update Shelf 0.9.3</title>
   <description>Saving a GitHub token enables GitHub CLI checks. This update also corrects empty uv results and skips app links whose targets are missing.</description>
   <pubDate>Tue, 01 Dec 2026 04:19:22 GMT</pubDate>

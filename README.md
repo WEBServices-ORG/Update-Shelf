@@ -4,19 +4,17 @@
 
 ## Current stable release
 
-**Update Shelf 0.9.17 (build 157)** for Apple silicon Macs running macOS 14 or later. Free download; [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L) is optional.
+**Update Shelf 0.9.4 (build 161)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/update-shelf/) · [Release notes](https://github.com/WEBServices-ORG/update-shelf/releases/tag/v0.9.17-build157)
+[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.4-build161)
 
-New in 0.9.17: Stop scanning now sits beside Check for updates. It prevents further checks after the current bounded command finishes, keeps previous completed results, and marks the interrupted scan incomplete. Launch app and Re-scan remain side by side. The older three-card layout and guarded uv pin correction are retained.
-
-Direct updates require a user-owned target and a supported single-app ZIP. DMG/PKG/delta, nested apps and framework-link archives remain external. Recovery keeps the app bundle, not documents or settings, and requires the recorded destination to remain present.
+Version 0.9.4 restores the native bridge for the current reviewed Homebrew revision. The previously reviewed revision remains supported. Other revisions use the normal Terminal flow.
 
 Opening or reopening Update Shelf shows saved results without starting an update check. Manual checks and separately enabled scheduled checks remain available. Saved results cannot authorize installation until refreshed. Broader release QA remains partial.
 
-The app and disk image are Developer ID signed, Apple-notarized and stapled. The in-app update feed offers build157. All four public release files match the verified distribution artifacts; the live download page and feed have been checked.
+The app and disk image are Developer ID signed, Apple-notarized, and stapled. The in-app update feed offers build 161.
 
-506 automated tests across 82 suites, independent review, native full-scan stop and restart checks pass. The restored layout and installed build157 were verified on the owner's Mac.
+375 automated tests passed. Isolated Homebrew and npm upgrades, broker denial and recovery, and a packaged read-only scan also passed.
 
 Source coverage varies. App Store updates remain managed by Apple; unsupported app updaters are handoffs, not direct installs. Broader keyboard/VoiceOver, second-Mac/standard-account, natural timer delivery across sleep, and failure/denial coverage remain unfinished. Stable designation does not claim those checks passed.
 
@@ -24,25 +22,23 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 ![Update Shelf 0.9.17 scan controls](docs/assets/update-shelf-0.9.17-screenshot-720p.png)
 
-Fresh native 720p screenshot (1280 × 720) of version0.9.17, showing the horizontal scan and app-action controls.
+Library preview from version 0.9.17.
 
 ## What the app does
 
 Update Shelf finds supported updates for Mac apps and tools, installs eligible updates after review, and directs you to the responsible app or store for the rest.
 
 - **Check:** Homebrew apps and tools, global npm packages, uv tools, connected GitHub releases, and supported built-in app update sources. Coverage varies; unknown versions stay unknown.
-- **Install:** eligible Homebrew, npm, uv and verified stable Sparkle ZIP updates through a reviewed, sequential queue. Direct app updates retain a recovery copy; failure stops the queue. App Store updates remain with Apple; unsupported vendor updates require their own updater or website.
+- **Install** eligible Homebrew, npm, and uv updates through a reviewed queue. App Store updates are managed by Apple. Other vendor updates are available through their own updater or website.
 - **Organize:** search, name/size sorting, postponement until tomorrow or next week, ignore-app and skip-version controls.
 - **Review outcomes:** searchable, filterable history distinguishes verified changes, failures, and results needing another check. Check again does not install anything.
-- **Connect sources:** supported GitHub release checks, identity-bound developer website bookmarks, detection-only cask comparisons and optional Sparkle preview checks. A bookmark alone does not provide automated version checks or installation authority.
+- **Connect sources** by mapping GitHub releases or bookmarking a developer website. Optional GitHub CLI checks can use a personal access token saved in macOS Keychain.
 - **Choose automation:** separately enabled scheduled checks and a separately enabled automatic tier limited to one eligible Homebrew app per successful cycle. Opening the app never starts an update check.
 
 Not every Mac app or plug-in is covered. An update candidate is not necessarily installable here. Signing/notarization and targeted tests do not mean broader QA is complete.
 
 ## Install
 
-[Download Update-Shelf-0.9.17-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/update-shelf/releases/download/v0.9.17-build157/Update-Shelf-0.9.17-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+[Download Update-Shelf-0.9.4-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.4-build161/Update-Shelf-0.9.4-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
 
-DMG SHA-256: `88dca1700b91a5df95f1cef10f572016b78fbc9e8ec7bd0e7ee72ae6d840edbe`
-
-Earlier releases remain historical; the primary download points to0.9.17/build157. See STATE.md for verification status and remaining QA limits.
+DMG SHA-256 `c4c6eb21e2988cd1f25a7d53e062352854ac2065873e54d132a47bbd97832dcf`
