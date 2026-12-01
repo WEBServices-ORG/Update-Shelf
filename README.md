@@ -4,15 +4,15 @@
 
 ## Current stable release
 
-**Update Shelf 0.9.5 (build 162)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+**Update Shelf 0.9.6 (build 163)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.5-build162)
+[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.6-build163)
 
-Version 0.9.5 reads the Sparkle listings for Nativ, TinyHand, and Updatest. Needs attention offers Open app alongside Retry check when the app has a recognized built-in updater.
+Version 0.9.6 puts item actions in the review bar and keeps versions and status at the top of a shorter detail pane. You can stop scans and stop an update queue after its current item finishes.
 
 Opening or reopening Update Shelf shows saved results without starting an update check. Manual checks and separately enabled scheduled checks remain available. Saved results cannot authorize installation until refreshed. Broader release QA remains partial.
 
-The app and disk image are Developer ID signed, Apple-notarized, and stapled. The in-app update feed offers build 162.
+The app and disk image are Developer ID signed, Apple-notarized, and stapled. The in-app update feed offers build 163.
 
 375 automated tests passed. Isolated Homebrew and npm upgrades, broker denial and recovery, and a packaged read-only scan also passed.
 
@@ -20,9 +20,9 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 ## App preview
 
-![Update Shelf 0.9.5 Needs attention view showing Retry check and Open app for an example item](docs/assets/update-shelf-0.9.5-screenshot-fhd.jpg)
+![Update Shelf 0.9.6 Update candidates view showing a checked npm update and the compact detail pane](docs/assets/update-shelf-0.9.6-screenshot-fhd.jpg)
 
-Update Shelf 0.9.5 build 162 with example data, captured at 1920 × 1080.
+Update Shelf 0.9.6 build 163 with example data, captured at 1920 × 1080.
 
 ## What the app does
 
@@ -39,6 +39,6 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 ## Install
 
-[Download Update-Shelf-0.9.5-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.5-build162/Update-Shelf-0.9.5-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+[Download Update-Shelf-0.9.6-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.6-build163/Update-Shelf-0.9.6-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
 
-DMG SHA-256 `6d2603871ee3f060f8933ec6286222079084a63b378cbbc1b84218443c4deaac`
+DMG SHA-256 `984e1a9b905b33fa5054b889cd6014a12c600952c909b76c8c902556445bc2ed`
