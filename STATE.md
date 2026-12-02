@@ -1,3 +1,9 @@
+## 0.9.7 build 164
+
+The Apple silicon app and DMG are Developer ID signed, notarized, and stapled. The app and mounted installer passed Gatekeeper. The Sparkle ZIP is 3128576 bytes and its EdDSA signature was verified. The appcast retains every earlier entry. The download page shows a 1920 × 1080 preview of the build 164 UI with example data.
+
+DMG SHA-256 `b0004c5a8449728d30b3e027a5b415fcef94cb26994e88098ad34fadfee89b09`.
+
 ## v0.9.17-docs.5 — consistent product buttons
 
 Download and Support hero buttons stack vertically, left aligned with a 12px gap,
