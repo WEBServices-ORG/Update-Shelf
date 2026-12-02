@@ -1,4 +1,4 @@
-<img src="docs/assets/update-shelf-icon-092.png" alt="Update Shelf app icon" width="128" height="128">
+<img src="docs/assets/update-shelf-icon-brand.png" alt="Update Shelf logo" width="128" height="128">
 
 # Update Shelf Releases
 

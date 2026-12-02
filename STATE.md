@@ -1,3 +1,7 @@
+## Branding update · 2026-12-02
+
+The project README and GitHub Pages header, hero, favicon, and touch icon use the new Update Shelf artwork.
+
 ## 0.9.7 build 164
 
 The Apple silicon app and DMG are Developer ID signed, notarized, and stapled. The app and mounted installer passed Gatekeeper. The Sparkle ZIP is 3128576 bytes and its EdDSA signature was verified. The appcast retains every earlier entry. The download page shows a 1920 × 1080 preview of the build 164 UI with example data.
