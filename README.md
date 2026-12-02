@@ -4,25 +4,25 @@
 
 ## Current stable release
 
-**Update Shelf 0.9.7 (build 164)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+**Update Shelf 0.9.94 (build 174)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.7-build164)
+[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.94-build174)
 
-Version 0.9.7 clarifies how to update npm and Corepack, and flags uv tools whose exact version pin prevents the available upgrade.
+A full-width filter row, fixed side panes, and a new app icon. Check one source from Update Tools and open Item Actions from the selected item’s details.
 
 Opening or reopening Update Shelf shows saved results without starting an update check. Manual checks and separately enabled scheduled checks remain available. Saved results cannot authorize installation until refreshed. Broader release QA remains partial.
 
-The app and disk image are Developer ID signed, Apple-notarized, and stapled. The in-app update feed offers build 164.
+The app and disk image are Developer ID signed, Apple-notarized, and stapled. The in-app update feed offers build 174.
 
-All 385 automated tests passed across 47 suites, along with the broker and scheduled-lock checks.
+All 391 automated tests passed across 48 suites, along with the broker and scheduled-lock checks.
 
 Source coverage varies. App Store updates remain managed by Apple; unsupported app updaters are handoffs, not direct installs. Broader keyboard/VoiceOver, second-Mac/standard-account, natural timer delivery across sleep, and failure/denial coverage remain unfinished. Stable designation does not claim those checks passed.
 
 ## App preview
 
-![Update Shelf 0.9.7 Update candidates view showing a checked npm update and the compact detail pane](docs/assets/update-shelf-0.9.7-screenshot-fhd.jpg)
+![Update Shelf with the full-width filter row, three sidebar sections, and Item Actions in the right pane](docs/assets/update-shelf-0.9.94-screenshot-fhd.jpg)
 
-Update Shelf 0.9.7 build 164 with example data, captured at 1920 × 1080.
+Update Shelf 0.9.94 build 174 with example data, captured at 1920 × 1080.
 
 ## What the app does
 
@@ -39,6 +39,6 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 ## Install
 
-[Download Update-Shelf-0.9.7-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.7-build164/Update-Shelf-0.9.7-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+[Download Update-Shelf-0.9.94-build174-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.94-build174/Update-Shelf-0.9.94-build174-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
 
-DMG SHA-256 `b0004c5a8449728d30b3e027a5b415fcef94cb26994e88098ad34fadfee89b09`
+DMG SHA-256 `17d45e087c95b961ce08429f1a725615dacebd8a92174a180cf01aed712eae71`

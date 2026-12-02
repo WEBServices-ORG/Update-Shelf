@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.94</title>
+  <description>A full-width filter row, fixed side panes, and a new app icon. Check one source from Update Tools and open Item Actions from the selected item’s details.</description>
+  <pubDate>Wed, 02 Dec 2026 05:14:43 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.94-build174</link>
+  <sparkle:version>174</sparkle:version>
+  <sparkle:shortVersionString>0.9.94</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.94-build174/Update-Shelf-0.9.94-build174-Apple-Silicon.zip" length="4605933" type="application/octet-stream" sparkle:edSignature="earHXGC4ipQwPQM+ape7rZD5zajp0NJHygwK/ZtvW+qQsygR+GQlxeq4eQQCeL1joY9SNAFGlxqiESVRcaoMDg==" />
+</item>
+<item>
   <title>Update Shelf 0.9.7</title>
   <description>Version 0.9.7 clarifies how to update npm and Corepack, and flags uv tools whose exact version pin prevents the available upgrade.</description>
   <pubDate>Wed, 02 Dec 2026 01:06:49 GMT</pubDate>

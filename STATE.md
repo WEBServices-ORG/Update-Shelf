@@ -1,3 +1,9 @@
+## Update Shelf 0.9.94 build 174
+
+The Apple silicon app and installer are Developer ID signed, notarized, and stapled. Both passed Gatekeeper. The Sparkle signature verifies for the 4605933-byte ZIP. All 391 tests and both harnesses passed. The download page uses a 1920 × 1080 capture with example data.
+
+DMG SHA-256 `17d45e087c95b961ce08429f1a725615dacebd8a92174a180cf01aed712eae71`.
+
 ## Branding update · 2026-12-02
 
 The project README and GitHub Pages header, hero, favicon, and touch icon use the new Update Shelf artwork.
