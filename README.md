@@ -4,27 +4,27 @@
 
 ## Current stable release
 
-**Update Shelf 0.9.96 (build 176)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+**Update Shelf 0.9.97 (build 177)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.96-build176)
+[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.97-build177)
 
-Save local clone folders in **Settings → GitHub repositories**. **Scan subfolders** starts on. Turn it off to check only the folders you select. The setting is saved for next time.
+Needs attention now reports outdated Homebrew receipts when the app already matches the catalog. MPluginManager shows the developer’s installer version alongside the macOS installer receipt.
 
-Publisher checks now show FluidVoice's stable Mac release and the Aerial migration for your macOS version. VoiceStudio and RX 12 publisher checks also work with their current official sources.
+Update Tools adds **Adopt Apps** for supported matches, **Update Homebrew**, **Homebrew Doctor**, cleanup previews, and a reviewed global npm update.
 
 Opening or reopening Update Shelf shows saved results without starting an update check. Manual checks and separately enabled scheduled checks remain available. Saved results cannot authorize installation until refreshed. Broader release QA remains partial.
 
 The app and disk image are Developer ID signed, Apple-notarized, and stapled.
 
-All 402 automated tests passed across 49 suites, along with the broker and scheduled-lock checks. The new setting and a live scan were verified on macOS 27.2.1.
+All 425 automated tests passed across 53 suites, along with the broker and scheduled-lock checks. The Homebrew controls and targeted scan results were verified on macOS 27.2.1. Five checks reported a temporary GitHub rate limit.
 
 Source coverage varies. App Store updates remain managed by Apple; unsupported app updaters are handoffs, not direct installs. Broader keyboard/VoiceOver, second-Mac/standard-account, natural timer delivery across sleep, and failure/denial coverage remain unfinished. Stable designation does not claim those checks passed.
 
 ## App preview
 
-![Update Shelf Settings showing the Scan subfolders option and two example GitHub checkouts](docs/assets/update-shelf-0.9.96-screenshot-fhd.jpg)
+![Update Shelf Homebrew on Disk with storage measurements and cleanup preview buttons](docs/assets/update-shelf-0.9.97-screenshot-fhd.jpg)
 
-Update Shelf 0.9.96 build 176 with example repositories, captured at 1920 × 1080.
+Update Shelf 0.9.97 build 177 · Homebrew on Disk
 
 ## What the app does
 
@@ -41,6 +41,6 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 ## Install
 
-[Download Update-Shelf-0.9.96-build176-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.96-build176/Update-Shelf-0.9.96-build176-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+[Download Update-Shelf-0.9.97-build177-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.97-build177/Update-Shelf-0.9.97-build177-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
 
-DMG SHA-256 `0ebd4fbf63cf7257ff1f3bd6b86a11c5bf5f1a41d4d8b61f1c87462538b43035`
+DMG SHA-256 `ccd35b6043e12af10f0f5979cb7cece559fd4dc3b7731b860c4c0e538aa31c2b`

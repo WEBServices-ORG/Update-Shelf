@@ -1,5 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.97</title>
+  <description>Review stale Homebrew records and the MPluginManager installer. Adopt supported apps, run Homebrew Doctor, preview cleanup, and update global npm packages.</description>
+  <pubDate>Wed, 09 Dec 2026 16:36:43 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.97-build177</link>
+  <sparkle:version>177</sparkle:version>
+  <sparkle:shortVersionString>0.9.97</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.97-build177/Update-Shelf-0.9.97-build177-Apple-Silicon.dmg" length="5252259" type="application/octet-stream" sparkle:edSignature="9Ny/gPONnaev8C3gbg2TqJ//dj16Fi289Qgw4xTbjYvgyEpCSbeY9WaxkwSsecQwm8hgmG9PAyWqmTeMK9tmCA==" />
+</item>
+<item>
   <title>Update Shelf 0.9.96</title>
   <description>Turn subfolder scanning on or off in Settings. Publisher checks now cover FluidVoice and Aerial migration and restore VoiceStudio and RX 12 results.</description>
   <pubDate>Wed, 09 Dec 2026 15:39:42 GMT</pubDate>
