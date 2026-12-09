@@ -49,6 +49,11 @@
     .trust-copy strong { display:block; margin-bottom:6px; }
     .trust-copy span { color:var(--muted); font-size:.9rem; }
     .hash { max-width:460px; color:#7d8490; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.68rem; overflow-wrap:anywhere; text-align:right; }
+    .release-candidate { display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; margin-top:52px; padding:32px; border:1px solid var(--line); border-radius:18px; background:var(--surface); }
+    .release-candidate h2 { margin:0 0 10px; font-size:clamp(1.45rem,3vw,2rem); line-height:1.12; }
+    .release-candidate .product { margin:0; }
+    .release-candidate .hash { margin-bottom:0; text-align:left; }
+    @media (max-width:850px) { .release-candidate { grid-template-columns:1fr; gap:24px; padding:24px; } }
     footer { min-height:150px; display:flex; align-items:center; justify-content:space-between; color:var(--muted); font-size:.78rem; }
     .publisher { display:flex; align-items:center; gap:10px; }
     .publisher img { width:28px; height:28px; border-radius:7px; }
@@ -78,7 +83,7 @@
             <a class="support" href="https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Support development</a>
             <div class="version">Version 0.9.99 · Build 179 · macOS 14 or later · Apple silicon<br>Signed &amp; notarized app</div>
           </div>
-          <p class="version"><a href="https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.99-build179">What’s new in 0.9.99</a></p>
+          <p class="version"><a href="https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.99-build179">What’s new in 0.9.99</a> · <a href="#release-candidate">Try the release candidate</a></p>
         </div>
         <figure class="product" style="margin:0">
           <div class="product-screenshot">
@@ -102,6 +107,22 @@
       <section class="trust" id="security">
         <div class="trust-copy"><strong>Developer ID signed. App and disk image notarized by Apple.</strong><span>Version 0.9.99 · Build 179 · macOS on Apple silicon<br>The app and the disk image are both notarized and stapled.</span></div>
         <div class="hash">SHA-256<br>c1642b125ab33e25faa3cc9707bd787c626b7d93a4b1a23ef3eefd2cdf6882f7</div>
+      </section>
+      <section class="release-candidate" id="release-candidate" aria-labelledby="rc1-title">
+        <div>
+          <h2 id="rc1-title">Update Shelf 1.0.0 RC1</h2>
+          <p class="version">Build 180 · macOS 27 Golden Gate · Apple silicon</p>
+          <p>Fixes an Installer receipt check that could block Adopt Apps. About Update Shelf displays the candidate version and build.</p>
+          <a class="support" href="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg" download>Download RC1</a>
+          <p class="version">Signed and notarized · Manual download · <a href="https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.1-build180">RC1 release notes</a></p>
+          <p class="hash">SHA-256<br>7e53f04ba57859e9a1ed0ae1476afc1bb1221183414548c0aaee972363b4b4d2</p>
+        </div>
+        <figure class="product">
+          <div class="product-screenshot">
+            <img src="assets/update-shelf-1.0.0-rc.1-screenshot-fhd.jpg" alt="Update Shelf 1.0.0 RC1 Homebrew Cask Catalog showing a search for audio editors." width="1920" height="1080" loading="lazy">
+          </div>
+          <figcaption class="screenshot-caption">Update Shelf 1.0.0 RC1 build 180 · Homebrew Cask Catalog</figcaption>
+        </figure>
       </section>
     </main>
     <footer><div class="publisher"><img src="assets/webservices-mark.png" alt=""><span>A WEBServices product</span></div><div class="footer-links"><a href="https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L" target="_blank" rel="noopener noreferrer">Support development</a><span>© 2026 WEBServices</span></div></footer>

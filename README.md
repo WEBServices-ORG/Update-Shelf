@@ -22,7 +22,17 @@ All 428 automated tests passed across 54 suites, along with the broker and sched
 
 Source coverage varies. App Store updates remain managed by Apple; unsupported app updaters are handoffs, not direct installs. Broader keyboard/VoiceOver, second-Mac/standard-account, natural timer delivery across sleep, and failure/denial coverage remain unfinished. Stable designation does not claim those checks passed.
 
-## App preview
+## Release candidate
+
+**Update Shelf 1.0.0 RC1 (build 180)** supports macOS 27 Golden Gate on Apple silicon. It fixes an Installer receipt check that could block Adopt Apps. The app and disk image are signed and notarized. All 429 tests passed, and installed smoke tests ran on macOS 27.2.1.
+
+[Download RC1](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg) · [RC1 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.1-build180)
+
+DMG SHA-256 `7e53f04ba57859e9a1ed0ae1476afc1bb1221183414548c0aaee972363b4b4d2`
+
+![Update Shelf 1.0.0 RC1 Homebrew Cask Catalog showing a search for audio editors](docs/assets/update-shelf-1.0.0-rc.1-screenshot-fhd.jpg)
+
+## Stable app preview
 
 ![Update Shelf Homebrew Cask Catalog showing a search for music players](docs/assets/update-shelf-0.9.99-screenshot-fhd.jpg)
 
