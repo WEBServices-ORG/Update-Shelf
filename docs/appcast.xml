@@ -1,5 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.98</title>
+  <description>Browse the official Homebrew Cask catalog directly in Update Shelf. Search by app name, cask token, or description, check published versions, and open the official cask page.</description>
+  <pubDate>Wed, 09 Dec 2026 17:33:33 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.98-build178</link>
+  <sparkle:version>178</sparkle:version>
+  <sparkle:shortVersionString>0.9.98</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.98-build178/Update-Shelf-0.9.98-build178-Apple-Silicon.dmg" length="5308757" type="application/octet-stream" sparkle:edSignature="2jVopHa/CQTG5ucdvWQ2i4qBcLEeFyuzCUKHjr8FrgN8u5VgkwbLGq7szBX/UGQZssqVyJbEiWijX9AU/Aa7Bg==" />
+</item>
+<item>
   <title>Update Shelf 0.9.97</title>
   <description>Review stale Homebrew records and the MPluginManager installer. Adopt supported apps, run Homebrew Doctor, preview cleanup, and update global npm packages.</description>
   <pubDate>Wed, 09 Dec 2026 16:36:43 GMT</pubDate>

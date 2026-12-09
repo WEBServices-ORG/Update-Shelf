@@ -1,3 +1,14 @@
+## Update Shelf 0.9.98 build 178
+
+The Apple silicon app and DMG passed Developer ID signature, notarization,
+stapling, and Gatekeeper checks. The Sparkle feed uses the same signed DMG
+as the download page. All 428 tests and both process harnesses passed.
+
+The Homebrew Cask Catalog loaded 7,053 active entries in the packaged
+macOS 27.2.1 QA build. Search, empty results, and refresh were verified.
+
+DMG SHA-256 `a84335d6246d203d48eeba93feb32a5554dbf22b5a8d582849c002d54fd14b9a`.
+
 ## Update Shelf 0.9.97 build 177
 
 The Apple silicon app and DMG passed Developer ID signature, notarization,
