@@ -1,28 +1,28 @@
-<img src="docs/assets/update-shelf-icon-brand.png" alt="Update Shelf logo" width="128" height="128">
+<img src="docs/assets/product_page_icon-256.png" alt="Update Shelf logo" width="128" height="128">
 
 # Update Shelf Releases
 
 ## Current stable release
 
-**Update Shelf 0.9.94 (build 174)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+**Update Shelf 0.9.95 (build 175)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.94-build174)
+[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.95-build175)
 
-A full-width filter row, fixed side panes, and a new app icon. Check one source from Update Tools and open Item Actions from the selected item’s details.
+Save multiple local clone folders in **Settings → GitHub repositories**. Update Shelf searches their subfolders and lists each checkout with its GitHub repository and local path. Your previously saved folder is carried over automatically.
 
 Opening or reopening Update Shelf shows saved results without starting an update check. Manual checks and separately enabled scheduled checks remain available. Saved results cannot authorize installation until refreshed. Broader release QA remains partial.
 
-The app and disk image are Developer ID signed, Apple-notarized, and stapled. The in-app update feed offers build 174.
+The app and disk image are Developer ID signed, Apple-notarized, and stapled.
 
-All 391 automated tests passed across 48 suites, along with the broker and scheduled-lock checks.
+All 398 automated tests passed across 49 suites, along with the broker and scheduled-lock checks.
 
 Source coverage varies. App Store updates remain managed by Apple; unsupported app updaters are handoffs, not direct installs. Broader keyboard/VoiceOver, second-Mac/standard-account, natural timer delivery across sleep, and failure/denial coverage remain unfinished. Stable designation does not claim those checks passed.
 
 ## App preview
 
-![Update Shelf with the full-width filter row, three sidebar sections, and Item Actions in the right pane](docs/assets/update-shelf-0.9.94-screenshot-fhd.jpg)
+![Update Shelf Settings showing saved folders and discovered local GitHub repositories](docs/assets/update-shelf-0.9.95-screenshot-fhd.jpg)
 
-Update Shelf 0.9.94 build 174 with example data, captured at 1920 × 1080.
+Update Shelf 0.9.95 build 175 with example repositories, captured at 1920 × 1080.
 
 ## What the app does
 
@@ -39,6 +39,6 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 ## Install
 
-[Download Update-Shelf-0.9.94-build174-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.94-build174/Update-Shelf-0.9.94-build174-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+[Download Update-Shelf-0.9.95-build175-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.95-build175/Update-Shelf-0.9.95-build175-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
 
-DMG SHA-256 `17d45e087c95b961ce08429f1a725615dacebd8a92174a180cf01aed712eae71`
+DMG SHA-256 `9aca8f8fd86b6050e3457f9d686067ddb01defd1b83643d996329896c55c23e5`
