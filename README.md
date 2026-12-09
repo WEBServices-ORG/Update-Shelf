@@ -4,9 +4,11 @@
 
 ## Current stable release
 
-**Update Shelf 0.9.98 (build 178)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+**Update Shelf 0.9.99 (build 179)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.98-build178)
+[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.99-build179)
+
+When an installed app already matches the Homebrew catalog, an older local receipt appears only in Technical details. Failed checks and ownership issues still appear in Needs attention.
 
 Choose **Browse Homebrew Casks…** under **Update Tools** to search by app name, cask token, or description. See catalog versions and open official cask pages. The catalog loads on opening and with **Refresh Catalog**.
 
@@ -22,9 +24,9 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 ## App preview
 
-![Update Shelf Homebrew Cask Catalog showing a search for music players](docs/assets/update-shelf-0.9.98-screenshot-fhd.jpg)
+![Update Shelf Homebrew Cask Catalog showing a search for music players](docs/assets/update-shelf-0.9.99-screenshot-fhd.jpg)
 
-Update Shelf 0.9.98 build 178 · Homebrew Cask Catalog
+Update Shelf 0.9.99 build 179 · Homebrew Cask Catalog
 
 ## What the app does
 
@@ -41,6 +43,6 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 ## Install
 
-[Download Update-Shelf-0.9.98-build178-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.98-build178/Update-Shelf-0.9.98-build178-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+[Download Update-Shelf-0.9.99-build179-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.99-build179/Update-Shelf-0.9.99-build179-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
 
-DMG SHA-256 `a84335d6246d203d48eeba93feb32a5554dbf22b5a8d582849c002d54fd14b9a`
+DMG SHA-256 `c1642b125ab33e25faa3cc9707bd787c626b7d93a4b1a23ef3eefd2cdf6882f7`

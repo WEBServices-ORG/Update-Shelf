@@ -1,5 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.99</title>
+  <description>When an installed app already matches the Homebrew catalog, an older local receipt appears only in Technical details. Failed checks and ownership issues still appear in Needs attention.</description>
+  <pubDate>Wed, 09 Dec 2026 18:08:02 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.99-build179</link>
+  <sparkle:version>179</sparkle:version>
+  <sparkle:shortVersionString>0.9.99</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.99-build179/Update-Shelf-0.9.99-build179-Apple-Silicon.dmg" length="5308878" type="application/octet-stream" sparkle:edSignature="PMBtaJW8tVGC3P6pkr/kI5SrEgqfG/tbaDa+tNG6AYbMTnUCri24YiC/FPvaSvG5ZaFPXePQ0jpvRJNGvCmyDw==" />
+</item>
+<item>
   <title>Update Shelf 0.9.98</title>
   <description>Browse the official Homebrew Cask catalog directly in Update Shelf. Search by app name, cask token, or description, check published versions, and open the official cask page.</description>
   <pubDate>Wed, 09 Dec 2026 17:33:33 GMT</pubDate>
