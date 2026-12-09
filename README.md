@@ -26,6 +26,8 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 **Update Shelf 1.0.0 RC1 (build 180)** supports macOS 27 Golden Gate on Apple silicon. It fixes an Installer receipt check that could block Adopt Apps. The app and disk image are signed and notarized. All 429 tests passed, and installed smoke tests ran on macOS 27.2.1.
 
+On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates…** to get RC1. The default feed also offers build 179 to compatible Macs running macOS 14–26.
+
 [Download RC1](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg) · [RC1 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.1-build180)
 
 DMG SHA-256 `7e53f04ba57859e9a1ed0ae1476afc1bb1221183414548c0aaee972363b4b4d2`

@@ -1,5 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 1.0.0 RC1</title>
+  <description>Release candidate for macOS 27 Golden Gate on Apple silicon. Fixes an Installer receipt check that could block Adopt Apps. About Update Shelf displays the candidate version and build.</description>
+  <pubDate>Wed, 09 Dec 2026 20:45:32 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.1-build180</link>
+  <sparkle:version>180</sparkle:version>
+  <sparkle:shortVersionString>1.0.0 RC1</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>27.0.0</sparkle:minimumSystemVersion>
+  <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg" length="5321921" type="application/octet-stream" sparkle:edSignature="vr0khp6rZgnRDPEhy0COa9zuKiCD8fte5o20h7/l2vQWhvOM9mB2UCeg9qNbrCl4SPPHzBmh7s/dRufqb7ldDg==" />
+</item>
+<item>
   <title>Update Shelf 0.9.99</title>
   <description>When an installed app already matches the Homebrew catalog, an older local receipt appears only in Technical details. Failed checks and ownership issues still appear in Needs attention.</description>
   <pubDate>Wed, 09 Dec 2026 18:08:02 GMT</pubDate>
