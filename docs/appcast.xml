@@ -1,5 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Update Shelf</title><item>
+  <title>Update Shelf 0.9.95</title>
+  <description>Choose multiple GitHub repository folders in Settings. Update Shelf scans subfolders by default, lists the repositories it finds, and carries over your previous folder.</description>
+  <pubDate>Wed, 09 Dec 2026 14:01:26 GMT</pubDate>
+  <link>https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.95-build175</link>
+  <sparkle:version>175</sparkle:version>
+  <sparkle:shortVersionString>0.9.95</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+  <enclosure url="https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.95-build175/Update-Shelf-0.9.95-build175-Apple-Silicon.dmg" length="5069071" type="application/octet-stream" sparkle:edSignature="Tr3+CKj3pNGX+A0NKQ99wQKrCKCerfXMN1PsgcbTYrOVjTt6oF70JKe3AQGs7BtefTE/NRJdEnhr2fuZmjqGCw==" />
+</item>
+<item>
   <title>Update Shelf 0.9.94</title>
   <description>A full-width filter row, fixed side panes, and a new app icon. Check one source from Update Tools and open Item Actions from the selected item’s details.</description>
   <pubDate>Wed, 02 Dec 2026 05:14:43 GMT</pubDate>

@@ -1,3 +1,9 @@
+## Update Shelf 0.9.95 build 175
+
+The public Sparkle feed offers the same notarized Apple silicon DMG as the
+download page. A fresh download matches the published SHA-256 and verifies
+against the Sparkle public key in build 174. Earlier feed entries are retained.
+
 ## Update Shelf 0.9.94 build 174
 
 The Apple silicon app and installer are Developer ID signed, notarized, and stapled. Both passed Gatekeeper. The Sparkle signature verifies for the 4605933-byte ZIP. All 391 tests and both harnesses passed. The download page uses a 1920 × 1080 capture with example data.
