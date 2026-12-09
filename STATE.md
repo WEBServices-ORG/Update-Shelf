@@ -1,3 +1,12 @@
+## Update Shelf 0.9.96 build 176
+
+The Apple silicon app and DMG passed Developer ID signature, notarization,
+stapling, and Gatekeeper checks. The in-app archive uses the same signed DMG
+as the download page. All 402 tests and both process harnesses passed.
+Settings and the publisher checks were verified on macOS 27.2.1.
+
+DMG SHA-256 `0ebd4fbf63cf7257ff1f3bd6b86a11c5bf5f1a41d4d8b61f1c87462538b43035`.
+
 ## Update Shelf 0.9.95 build 175
 
 The public Sparkle feed offers the same notarized Apple silicon DMG as the
