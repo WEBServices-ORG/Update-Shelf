@@ -1,10 +1,10 @@
-<img src="docs/assets/product_page_icon-256.png" alt="Update Shelf logo" width="128" height="128">
+<img src="https://webservices-org.github.io/Update-Shelf/assets/product_page_icon-256.png" alt="Update Shelf logo" width="128" height="128">
 
 # Update Shelf Releases
 
 ## Current stable release
 
-**Update Shelf 0.9.99 (build 179)** for Apple silicon Macs running macOS 14 or later. The app is free to download. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+**Update Shelf 0.9.99 (build 179)** for Apple silicon Macs running macOS 14 or later. The app is free to download. The app source code is private. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
 [Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.99-build179)
 
@@ -32,11 +32,11 @@ On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates…** 
 
 DMG SHA-256 `7e53f04ba57859e9a1ed0ae1476afc1bb1221183414548c0aaee972363b4b4d2`
 
-![Update Shelf 1.0.0 RC1 Homebrew Cask Catalog showing a search for audio editors](docs/assets/update-shelf-1.0.0-rc.1-screenshot-fhd.jpg)
+![Update Shelf 1.0.0 RC1 Homebrew Cask Catalog showing a search for audio editors](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.0.0-rc.1-screenshot-fhd.jpg)
 
 ## Stable app preview
 
-![Update Shelf Homebrew Cask Catalog showing a search for music players](docs/assets/update-shelf-0.9.99-screenshot-fhd.jpg)
+![Update Shelf Homebrew Cask Catalog showing a search for music players](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-0.9.99-screenshot-fhd.jpg)
 
 Update Shelf 0.9.99 build 179 · Homebrew Cask Catalog
 
