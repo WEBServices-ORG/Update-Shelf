@@ -2,7 +2,7 @@
 
 # Update Shelf Releases
 
-[Download RC1 for macOS 27](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+[Download RC2 for macOS 27](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.2-build181/Update-Shelf-1.0.0-rc.2-build181-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
 ## Stable build
 
@@ -12,7 +12,7 @@
 
 When an installed app already matches the Homebrew catalog, an older local receipt appears only in Technical details. Failed checks and ownership issues still appear in Needs attention.
 
-Choose **Browse Homebrew Casks…** under **Update Tools** to search by app name, cask token, or description. See catalog versions and open official cask pages. The catalog loads on opening and with **Refresh Catalog**.
+Choose **Browse Homebrew Casks** under **Update Tools** to search by app name, cask token, or description. See catalog versions and open official cask pages. The catalog loads on opening and with **Refresh Catalog**.
 
 Update Tools also includes **Adopt Apps** for supported matches, **Update Homebrew**, **Homebrew Doctor**, cleanup previews, and a reviewed global npm update.
 
@@ -26,13 +26,13 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 ## Release candidate
 
-**Update Shelf 1.0.0 RC1 (build 180)** supports macOS 27 Golden Gate on Apple silicon. It fixes an Installer receipt check that could block Adopt Apps. The app and disk image are signed and notarized. All 429 tests passed, and installed smoke tests ran on macOS 27.2.1.
+**Update Shelf 1.0.0 RC2 (build 181)** supports macOS 27 Golden Gate on Apple silicon. Check tracked GitHub branches, review incoming commits, and apply selected fast-forward updates to clean local clones. RC2 also widens the library sidebar and simplifies button labels. The app and disk image are signed and notarized. All 433 tests passed, and the clone-update workflow was verified on macOS 27.2.1.
 
-On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates…** to get RC1. The stable build 179 download is currently unavailable. RC1 requires macOS 27.
+On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates** to get RC2. The stable build 179 download is currently unavailable. RC2 requires macOS 27.
 
-[Download RC1](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg) · [RC1 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.1-build180)
+[Download RC2](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.2-build181/Update-Shelf-1.0.0-rc.2-build181-Apple-Silicon.dmg) · [RC2 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.2-build181)
 
-DMG SHA-256 `7e53f04ba57859e9a1ed0ae1476afc1bb1221183414548c0aaee972363b4b4d2`
+DMG SHA-256 `9651b2c68c7095b6d073b2c9b3d6f80ab55e7760519ab397849c084bac58dbb7`
 
 ![Update Shelf 1.0.0 RC1 Homebrew Cask Catalog showing a search for audio editors](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.0.0-rc.1-screenshot-fhd.jpg)
 
@@ -59,4 +59,4 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 On macOS 27, download the release candidate DMG above, open it, and drag Update Shelf into Applications.
 
-DMG SHA-256 `c1642b125ab33e25faa3cc9707bd787c626b7d93a4b1a23ef3eefd2cdf6882f7`
+Historical build 179 DMG SHA-256 `c1642b125ab33e25faa3cc9707bd787c626b7d93a4b1a23ef3eefd2cdf6882f7`
