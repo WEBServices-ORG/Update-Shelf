@@ -6,7 +6,7 @@
 
 **Update Shelf 0.9.99 (build 179)** for Apple silicon Macs running macOS 14 or later. The app is free to download. The app source code is private. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-[Download page](https://webservices-org.github.io/Update-Shelf/) · [Release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v0.9.99-build179)
+[Product website](https://webservices-org.github.io/Update-Shelf/) · [Public releases](https://github.com/WEBServices-ORG/Update-Shelf/releases)
 
 When an installed app already matches the Homebrew catalog, an older local receipt appears only in Technical details. Failed checks and ownership issues still appear in Needs attention.
 
@@ -26,7 +26,7 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 **Update Shelf 1.0.0 RC1 (build 180)** supports macOS 27 Golden Gate on Apple silicon. It fixes an Installer receipt check that could block Adopt Apps. The app and disk image are signed and notarized. All 429 tests passed, and installed smoke tests ran on macOS 27.2.1.
 
-On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates…** to get RC1. The default feed also offers build 179 to compatible Macs running macOS 14–26.
+On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates…** to get RC1. The stable build 179 download is currently unavailable. RC1 requires macOS 27.
 
 [Download RC1](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg) · [RC1 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.1-build180)
 
@@ -55,6 +55,6 @@ Not every Mac app or plug-in is covered. An update candidate is not necessarily 
 
 ## Install
 
-[Download Update-Shelf-0.9.99-build179-Apple-Silicon.dmg](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v0.9.99-build179/Update-Shelf-0.9.99-build179-Apple-Silicon.dmg), open it, and drag Update Shelf into Applications.
+On macOS 27, download the release candidate DMG above, open it, and drag Update Shelf into Applications.
 
 DMG SHA-256 `c1642b125ab33e25faa3cc9707bd787c626b7d93a4b1a23ef3eefd2cdf6882f7`
