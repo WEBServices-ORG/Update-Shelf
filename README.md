@@ -2,9 +2,11 @@
 
 # Update Shelf Releases
 
-## Current stable release
+[Download RC1 for macOS 27](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.1-build180/Update-Shelf-1.0.0-rc.1-build180-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-**Update Shelf 0.9.99 (build 179)** for Apple silicon Macs running macOS 14 or later. The app is free to download. The app source code is private. [Support development via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+## Stable build
+
+**Update Shelf 0.9.99 (build 179)** for Apple silicon Macs running macOS 14 or later. The app is free to download. The app source code is private.
 
 [Product website](https://webservices-org.github.io/Update-Shelf/) · [Public releases](https://github.com/WEBServices-ORG/Update-Shelf/releases)
 
