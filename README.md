@@ -2,7 +2,7 @@
 
 # Update Shelf Releases
 
-[Download RC4 for macOS 27](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.4-build183/Update-Shelf-1.0.0-rc.4-build183-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+[Download RC5 for macOS 27](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.5-build184/Update-Shelf-1.0.0-rc.5-build184-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
 ## Stable build
 
@@ -26,15 +26,15 @@ Source coverage varies. App Store updates remain managed by Apple; unsupported a
 
 ## Release candidate
 
-**Update Shelf 1.0.0 RC4 (build 183)** supports macOS 27 Golden Gate on Apple silicon. Test administrator permission independently of Homebrew. RC4 adds support for Homebrew revision 62e3a41da2. You can protect individual apps from bulk updates and exclude selected GitHub repositories from checks.
+**Update Shelf 1.0.0 RC5 (build 184)** supports macOS 27 Golden Gate on Apple silicon. The menu bar now shows the original Update Shelf app icon, matching the library and About window. RC5 retains the Homebrew compatibility and update safeguards from RC4.
 
-On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates** to get RC4. The stable build 179 download is currently unavailable. RC4 requires macOS 27.
+On eligible Macs, choose **Update Shelf → Check for Update Shelf Updates** to get RC5. The stable build 179 download is currently unavailable. RC5 requires macOS 27.
 
-[Download RC4](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.4-build183/Update-Shelf-1.0.0-rc.4-build183-Apple-Silicon.dmg) · [RC4 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.4-build183)
+[Download RC5](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.0.0-rc.5-build184/Update-Shelf-1.0.0-rc.5-build184-Apple-Silicon.dmg) · [RC5 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.0.0-rc.5-build184)
 
-DMG SHA-256 `02cc6bb6032182ff22c56f76d9b113737fea114f42cdcae5bace09134fab9d70`
+DMG SHA-256 `dc9b93d749195ec9fcdb075e2f951ea1487480f76ada42294a37058fa26d676f`
 
-![Update Shelf 1.0.0 RC4 Homebrew Cask Catalog showing a search for audio editors](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.0.0-rc.4-screenshot-fhd.jpg)
+![Update Shelf 1.0.0 RC5 Homebrew Cask Catalog showing a search for audio editors](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.0.0-rc.5-screenshot-fhd.jpg)
 
 ## Stable app preview
 
