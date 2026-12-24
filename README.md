@@ -4,28 +4,28 @@
 
 Compare installed and available versions of your Mac apps and command-line tools. Review supported updates in one place and open the developer’s updater for the rest.
 
-[Download 1.1.5 for Mac](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.1.5-build198/Update-Shelf-1.1.5-build198-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+[Download 1.1.6 for Mac](https://github.com/WEBServices-ORG/Update-Shelf/releases/download/v1.1.6-build199/Update-Shelf-1.1.6-build199-Apple-Silicon.dmg) · [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) · [Support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 
-**Stable 1.1.5 · Build 198** · Free for Apple silicon Macs running macOS 27 or later. The app and DMG are signed with Developer ID and notarized by Apple.
+**Stable 1.1.6 · Build 199** · Free for Apple silicon Macs running macOS 27 or later. The app and DMG are signed with Developer ID and notarized by Apple.
 
-[![Update Shelf 1.1.5 library showing sample apps and tools with HandBrake selected](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.1.5-library-fhd.jpg)](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.1.5-library-fhd.jpg)
+[![Update Shelf 1.1.6 library showing sample apps and tools with HandBrake selected](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.1.6-library-fhd.jpg)](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.1.6-library-fhd.jpg)
 
 ## Install or upgrade
 
 - **First install** — Open the DMG, drag Update Shelf into Applications, then launch it and choose **Check for updates** to scan your Mac.
 - **Existing installation** — Choose **Update Shelf → Check for Update Shelf Updates** to upgrade Update Shelf itself.
 
-[1.1.5 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.1.5-build198) · [Product website](https://webservices-org.github.io/Update-Shelf/) · [All releases](https://github.com/WEBServices-ORG/Update-Shelf/releases)
+[1.1.6 release notes](https://github.com/WEBServices-ORG/Update-Shelf/releases/tag/v1.1.6-build199) · [Product website](https://webservices-org.github.io/Update-Shelf/) · [All releases](https://github.com/WEBServices-ORG/Update-Shelf/releases)
 
-## What changed in 1.1.5
+## What changed in 1.1.6
 
-Update Shelf now filters out Homebrew release candidates such as Hermes Agent 1.1.0,rc.2 from new checks and saved results. A newer stable release can still appear even if you have a release candidate installed.
+Needs attention groups GitHub rate limits and retries affected checks after the countdown. Update Shelf distinguishes apps with the same name and keeps Open app available after you re-scan an item.
 
 ## Review updates
 
 Filter by app, tool or source. Compare versions side by side, then select an item to inspect its details. Refresh saved results before installing or removing software.
 
-![Update Shelf 1.1.5 update candidates showing sample versions with ripgrep selected](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.1.5-candidates-fhd.jpg)
+![Update Shelf 1.1.6 update candidates showing sample versions with ripgrep selected](https://webservices-org.github.io/Update-Shelf/assets/update-shelf-1.1.6-candidates-fhd.jpg)
 
 - **Check:** Homebrew apps and tools, global npm packages, uv tools, connected GitHub releases, and supported built-in app update sources. Coverage varies. Unknown versions stay unknown.
 - **Install** eligible Homebrew, npm, and uv updates through a reviewed queue. App Store updates are managed by Apple. Other vendor updates are available through their own updater or website.
@@ -36,6 +36,6 @@ Filter by app, tool or source. Compare versions side by side, then select an ite
 
 ## Verify the download
 
-DMG SHA-256 `718281bed691312199e06823bea6f260d187f38db70a941d1dc12616f159ba8c`
+DMG SHA-256 `442903536dfbd5d393c9fe144e2548a960a47a97d5fa037add04cfd8797a6af5`
 
 All 444 automated tests passed. The installed app passed the Homebrew bridge check on Apple silicon.
